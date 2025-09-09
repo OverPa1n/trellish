@@ -20,6 +20,10 @@ export default [
               sourceTag: '*',
               onlyDependOnLibsWithTags: ['*'],
             },
+            {
+              sourceTag: 'type:models',
+              onlyDependOnLibsWithTags: ['type:models'],
+            },
           ],
         },
       ],
